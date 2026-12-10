@@ -53,7 +53,7 @@ export default function Hero() {
             <motion.span initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.25, ease }} className="block text-[clamp(3.5rem,9vw,7.7rem)]">
               that{" "}
               <span className="relative inline-block px-[0.12em]">
-                <motion.span initial={{ clipPath: "inset(0 100% 0 0)" }} animate={{ clipPath: "inset(0 0% 0 0)" }} transition={{ duration: 0.7, delay: 0.75, ease }} className="absolute inset-x-0 bottom-[0.02em] top-[0.08em] -rotate-2">
+                <motion.span initial={{ clipPath: "inset(0 100% 0 0)" }} animate={{ clipPath: "inset(0 0% 0 0)" }} transition={{ duration: 0.7, delay: 0.75, ease }} className="absolute -inset-x-[0.06em] -bottom-[0.16em] -top-[0.02em] -rotate-2">
                   <Brush className="h-full w-full" />
                 </motion.span>
                 <span className="relative text-ink-dark">junky.</span>

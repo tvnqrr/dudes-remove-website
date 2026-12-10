@@ -27,9 +27,10 @@ export default function Header() {
       raf = 0;
       setScrolled(window.scrollY > 12);
       let cur = "";
+      let best = -Infinity;
       for (const n of NAV) {
-        const el = document.getElementById(n.id);
-        if (el && el.getBoundingClientRect().top < window.innerHeight * 0.4) cur = n.id;
+        const t = document.getElementById(n.id)?.getBoundingClientRect().top ?? Infinity;
+        if (t < window.innerHeight * 0.4 && t > best) { best = t; cur = n.id; }
       }
       const foot = document.getElementById("footer");
       if (foot && foot.getBoundingClientRect().top < window.innerHeight * 0.5) cur = "";
