@@ -13,6 +13,7 @@ const [b800i, b800, b600i, inter, mono] = await Promise.all([
   readFile(join(dir, "Inter-500.woff")),
   readFile(join(dir, "Mono-700.woff")),
 ]);
+const logo = `data:image/png;base64,${(await readFile(join(dir, "logo.png"))).toString("base64")}`;
 
 const LIME = "#A3E635";
 const BRUSH =
@@ -36,23 +37,9 @@ export function renderOg() {
         <div style={{ position: "absolute", inset: 0, display: "flex", backgroundImage: "linear-gradient(20deg, rgba(163,230,53,0.14) 0%, rgba(163,230,53,0) 30%)" }} />
 
         {/* emblem */}
-        <div style={{ position: "absolute", left: 72, top: 58, display: "flex", alignItems: "center", gap: 16 }}>
-          <svg width="76" height="76" viewBox="0 0 48 48">
-            <path d="M9 4h34l-4 40H5z" fill={LIME} />
-            <path d="M12 23h18l-2.2 15H14.2z" fill="none" stroke="#070807" strokeWidth="3.2" strokeLinejoin="round" />
-            <path d="M10.5 23h21" stroke="#070807" strokeWidth="3.2" strokeLinecap="round" />
-            <path d="M22 18 33 9m0 0h-7m7 0v7" fill="none" stroke="#070807" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M17 29v5m5-5v5" stroke="#070807" strokeWidth="2.4" strokeLinecap="round" />
-          </svg>
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ display: "flex", fontSize: 44, fontWeight: 800, fontStyle: "italic", lineHeight: 0.9, letterSpacing: -0.5 }}>DUDES</div>
-            <div style={{ display: "flex", position: "relative", marginTop: 2, padding: "0 8px" }}>
-              <div style={{ position: "absolute", left: 0, top: 0, display: "flex" }}>
-                <Brush w={128} h={34} />
-              </div>
-              <div style={{ display: "flex", fontSize: 28, fontWeight: 800, fontStyle: "italic", color: "#070807", letterSpacing: 2.5, lineHeight: 1.2 }}>REMOVE</div>
-            </div>
-          </div>
+        <div style={{ position: "absolute", left: 66, top: 40, display: "flex" }}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={logo} width={124} height={124} alt="" style={{ borderRadius: 999 }} />
         </div>
 
         <div style={{ position: "absolute", right: 72, top: 78, display: "flex", alignItems: "center", gap: 10, border: "2px solid rgba(163,230,53,0.5)", borderRadius: 999, padding: "10px 22px", fontFamily: "Mono", fontSize: 20, color: LIME, letterSpacing: 3 }}>

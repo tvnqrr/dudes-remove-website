@@ -41,11 +41,12 @@ export function Wordmark({ className = "" }: { className?: string }) {
   );
 }
 
-export function Logo({ className = "" }: { className?: string }) {
+export function Logo({ className = "", size = 52 }: { className?: string; size?: number }) {
   return (
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
-      <Mark size={38} />
-      <Wordmark />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/media/logo-round.png" alt="Dudes Remove" width={size} height={size} style={{ width: size, height: size }} className="rounded-full shadow-[0_0_24px_-6px_rgba(163,230,53,0.7)]" />
+      <Wordmark className="hidden sm:inline-flex" />
     </span>
   );
 }

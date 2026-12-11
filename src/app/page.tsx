@@ -1,3 +1,4 @@
+import BeforeAfter from "@/components/BeforeAfter";
 import Closing from "@/components/Closing";
 import Estimator from "@/components/Estimator";
 import Header from "@/components/Header";
@@ -12,6 +13,7 @@ export default function Home() {
       <main>
         <Hero />
         <Services />
+        <BeforeAfter />
         <Estimator />
         <Closing />
       </main>

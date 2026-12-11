@@ -9,6 +9,7 @@ import { scrollToId } from "@/lib/quote";
 
 const NAV = [
   { id: "services", label: "Services" },
+  { id: "results", label: "Before / After" },
   { id: "estimator", label: "Load Estimator" },
   { id: "socials", label: "Socials" },
   { id: "quote", label: "Get Quote" },
@@ -67,7 +68,7 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-2">
-            <a href={BRAND.tel} className="mono hidden items-center gap-2 rounded-xl px-3 py-2 text-[14px] font-medium text-ink transition-colors hover:text-lime md:flex">
+            <a href={BRAND.tel} className="mono hidden items-center gap-2 rounded-xl px-3 py-2 text-[14px] font-medium text-ink transition-colors hover:text-lime xl:flex">
               <Phone size={15} className="text-lime" /> {BRAND.phone}
             </a>
             <button onClick={() => go("estimator")} className="btn btn-lime hidden !h-11 !rounded-xl !px-4 !text-[14px] sm:inline-flex">

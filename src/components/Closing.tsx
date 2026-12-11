@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, Calculator, MessageSquareText, Phone, Plus } from "lucide-react";
-import { Brush, IconInstagram, IconTikTok, Logo, Mark } from "./Brand";
+import { Brush, IconInstagram, IconTikTok, Logo } from "./Brand";
 import { Reveal, SectionHead } from "./Reveal";
 import { BRAND } from "@/lib/site";
 import { scrollToId } from "@/lib/quote";
@@ -26,7 +26,7 @@ export default function Closing() {
       <section id="socials" className="relative overflow-clip py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <SectionHead
-            index="03"
+            index="04"
             eyebrow="Socials"
             title={<>See the Dudes<br /><span className="text-lime">in action.</span></>}
             body={<>Follow <span className="mono text-ink">{BRAND.handle}</span> on TikTok and Instagram to see the crew and the truck at work.</>}
@@ -44,8 +44,8 @@ export default function Closing() {
                 >
                   <Icon className="pointer-events-none absolute -bottom-10 -right-8 h-64 w-64 text-lime opacity-[0.06] transition-opacity duration-500 group-hover:opacity-[0.12]" />
                   <div className="relative flex items-center gap-4">
-                    <span className="relative grid h-16 w-16 place-items-center rounded-full border-2 border-lime bg-black">
-                      <Mark size={36} />
+                    <span className="relative block h-16 w-16 overflow-hidden rounded-full ring-2 ring-lime">
+                      <img src="/media/logo-round.png" alt="" width={64} height={64} className="h-full w-full" />
                     </span>
                     <div>
                       <p className="mono text-[17px] font-bold text-ink">{BRAND.handle}</p>
@@ -68,7 +68,7 @@ export default function Closing() {
       <section id="faq" className="relative py-20 sm:py-28">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[0.8fr_1.2fr] lg:px-8">
           <Reveal>
-            <p className="eyebrow mb-4">04 / Quick answers</p>
+            <p className="eyebrow mb-4">05 / Quick answers</p>
             <h2 className="display text-[clamp(2.8rem,5.4vw,4.6rem)]">Before you<br />text us.</h2>
           </Reveal>
           <div className="space-y-3">
@@ -110,7 +110,7 @@ export default function Closing() {
           </Reveal>
 
           <div className="mt-20 flex flex-col items-center justify-between gap-6 border-t border-hair pt-8 md:flex-row">
-            <Logo />
+            <Logo size={72} />
             <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[14px] text-muted">
               {[["services", "Services"], ["estimator", "Load Estimator"], ["socials", "Socials"], ["faq", "FAQ"]].map(([id, l]) => (
                 <button key={id} onClick={() => scrollToId(id)} className="transition-colors hover:text-lime">{l}</button>

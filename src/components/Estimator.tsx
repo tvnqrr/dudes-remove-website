@@ -78,7 +78,7 @@ export default function Estimator() {
       <div className="grid-bg pointer-events-none absolute inset-0 opacity-50 [mask-image:linear-gradient(to_bottom,transparent,black_20%,black_80%,transparent)]" />
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <SectionHead
-          index="02"
+          index="03"
           eyebrow="Load estimator"
           title={<>Build your load.<br /><span className="text-lime">Send it in one text.</span></>}
           body="Pick how much truck you'll fill, tick what's going and where we're headed. You get a clean summary to text or call in. The crew confirms your price."
